@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-08T11:33:28.332Z",
+    "generatedAt": "2026-12-09T12:15:54.007Z",
     "totalSites": 10,
     "successCount": 9,
     "errorCount": 1
@@ -58,9 +58,9 @@
       "url": "https://github.com/Ouonnki/OuonnkiTV",
       "desc": "基于LibreTV修改",
       "type": "GitHub网站",
-      "lastCommitTime": "2026-08-14T02:49:45Z",
-      "packageVersion": "main-c75b08d",
-      "packageUpdateTime": "2026-08-16T20:03:14-07:00",
+      "lastCommitTime": "2026-12-09T11:16:56Z",
+      "packageVersion": "2.1",
+      "packageUpdateTime": "2026-12-09T03:47:03-08:00",
       "status": "success"
     },
     {
