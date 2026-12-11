@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-10T14:59:09.563Z",
+    "generatedAt": "2026-12-11T16:00:01.565Z",
     "totalSites": 10,
     "successCount": 9,
     "errorCount": 1
@@ -11,9 +11,9 @@
       "url": "https://github.com/SzeMeng76/LunaTV",
       "desc": "LunaTV Enhanced Edition",
       "type": "GitHub网站",
-      "lastCommitTime": "2026-11-01T13:04:50Z",
+      "lastCommitTime": "2026-12-11T13:25:46Z",
       "packageVersion": "latest",
-      "packageUpdateTime": "2026-11-01T05:08:01-08:00",
+      "packageUpdateTime": "2026-12-11T05:28:48-08:00",
       "status": "success"
     },
     {
@@ -58,9 +58,9 @@
       "url": "https://github.com/Ouonnki/OuonnkiTV",
       "desc": "基于LibreTV修改",
       "type": "GitHub网站",
-      "lastCommitTime": "2026-12-10T03:06:57Z",
-      "packageVersion": "sha-dd5e1da",
-      "packageUpdateTime": "2026-12-09T19:22:28-08:00",
+      "lastCommitTime": "2026-12-11T09:14:09Z",
+      "packageVersion": "2.3",
+      "packageUpdateTime": "2026-12-11T03:14:07-08:00",
       "status": "success"
     },
     {
